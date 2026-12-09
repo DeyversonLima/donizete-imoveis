@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+
+    --background: 210 20% 98%;
+    --foreground: 220 20% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 10%;
+    --primary: 222 78% 10%;
+    --primary-foreground: 210 20% 98%;
+    --secondary: 214 32% 91%;
+    --secondary-foreground: 222 78% 10%;
+    --muted: 214 32% 91%;
+    --muted-foreground: 220 10% 40%;
+    --accent: 40 52% 55%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 40 52% 55%;
+    --chart-1: 222 78% 10%;
+    --chart-2: 40 52% 55%;
+    --chart-3: 214 32% 70%;
+    --chart-4: 220 10% 40%;
+    --chart-5: 210 20% 98%;
+    --radius: 0.5rem;
+    --sidebar-background: 222 78% 10%;
+    --sidebar-foreground: 210 20% 98%;
+    --sidebar-primary: 40 52% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222 60% 16%;
+    --sidebar-accent-foreground: 210 20% 98%;
+    --sidebar-border: 222 60% 16%;
+    --sidebar-ring: 40 52% 55%;
+  }
+
+  .dark {
+    --background: 222 78% 6%;
+    --foreground: 210 20% 95%;
+    --card: 222 60% 10%;
+    --card-foreground: 210 20% 95%;
+    --popover: 222 60% 10%;
+    --popover-foreground: 210 20% 95%;
+    --primary: 40 52% 55%;
+    --primary-foreground: 222 78% 10%;
+    --secondary: 222 60% 16%;
+    --secondary-foreground: 210 20% 95%;
+    --muted: 222 60% 16%;
+    --muted-foreground: 214 20% 60%;
+    --accent: 40 52% 55%;
+    --accent-foreground: 222 78% 10%;
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 222 40% 18%;
+    --input: 222 40% 18%;
+    --ring: 40 52% 55%;
+    --chart-1: 40 52% 55%;
+    --chart-2: 214 32% 70%;
+    --chart-3: 220 10% 60%;
+    --chart-4: 210 20% 80%;
+    --chart-5: 222 78% 20%;
+    --sidebar-background: 222 78% 6%;
+    --sidebar-foreground: 210 20% 95%;
+    --sidebar-primary: 40 52% 55%;
+    --sidebar-primary-foreground: 222 78% 10%;
+    --sidebar-accent: 222 60% 12%;
+    --sidebar-accent-foreground: 210 20% 95%;
+    --sidebar-border: 222 40% 18%;
+    --sidebar-ring: 40 52% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .text-gold {
+    color: hsl(40 52% 55%);
+  }
+  .bg-gold {
+    background-color: hsl(40 52% 55%);
+  }
+  .bg-navy {
+    background-color: hsl(222 78% 10%);
+  }
+  .text-navy {
+    color: hsl(222 78% 10%);
+  }
+  .glass {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 0.5px solid rgba(255, 255, 255, 0.3);
+  }
+  .glass-dark {
+    background: rgba(10, 17, 40, 0.8);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 0.5px solid rgba(255, 255, 255, 0.1);
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(214 32% 91%);
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(40 52% 55%);
+  border-radius: 3px;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes countUp {
+  from { opacity: 0; transform: scale(0.5); }
+  to { opacity: 1; transform: scale(1); }
+}

@@ -1,0 +1,107 @@
+{
+  "name": "Property",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Property title"
+    },
+    "description": {
+      "type": "string",
+      "description": "Full description"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "casa",
+        "apartamento",
+        "terreno",
+        "comercial",
+        "cobertura",
+        "ch\u00e1cara"
+      ],
+      "description": "Property type"
+    },
+    "transaction": {
+      "type": "string",
+      "enum": [
+        "venda",
+        "aluguel"
+      ],
+      "description": "Transaction type"
+    },
+    "price": {
+      "type": "number",
+      "description": "Price in BRL"
+    },
+    "area": {
+      "type": "number",
+      "description": "Area in m\u00b2"
+    },
+    "bedrooms": {
+      "type": "number",
+      "description": "Number of bedrooms"
+    },
+    "bathrooms": {
+      "type": "number",
+      "description": "Number of bathrooms"
+    },
+    "garages": {
+      "type": "number",
+      "description": "Number of garage spots"
+    },
+    "city": {
+      "type": "string"
+    },
+    "neighborhood": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string"
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Image URLs"
+    },
+    "features": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Features like pool, garden, etc."
+    },
+    "badge": {
+      "type": "string",
+      "enum": [
+        "novo",
+        "destaque",
+        "luxo",
+        ""
+      ],
+      "default": ""
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "dispon\u00edvel",
+        "vendido",
+        "reservado",
+        "negocia\u00e7\u00e3o"
+      ],
+      "default": "dispon\u00edvel"
+    },
+    "featured": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "title",
+    "type",
+    "transaction",
+    "price"
+  ]
+}
